@@ -1,0 +1,9 @@
+.env
+test_messenger.db
+__pycache__/
+*.pyc
+.venv/
+env/
+*.db
+*.mp4
+*.png
